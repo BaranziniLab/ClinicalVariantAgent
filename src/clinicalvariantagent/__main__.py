@@ -1,4 +1,4 @@
-from clinicalvariantagent.cli import main
+from clinicalvariantagent.server import main
 
 if __name__ == "__main__":
     main()

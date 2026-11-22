@@ -1,18 +1,18 @@
 {
   "name": "clinicalvariantagent",
   "display_name": "ClinicalVariantAgent",
-  "description": "MCP access to ClinVar, MyVariant.info, gnomAD-style resources, dbSNP, and pharmacogenomics references for guarded clinical variant evidence review.",
-  "version": "0.1.0",
+  "description": "Final release. ClinVar, MyVariant.info and ClinPGx lookups, now covered by BioMCP (BioMCPAgent), which replaces this extension. It keeps working until you switch, and gets no further updates.",
+  "version": "0.2.0",
   "entry_point": "clinicalvariantagent",
   "repository": "https://github.com/BaranziniLab/ClinicalVariantAgent",
   "license": "Apache-2.0",
-  "tools_count": 6,
+  "tools_count": 2,
   "env_vars": [
     {
       "key": "CLINICAL_VARIANT_CONTACT_EMAIL",
       "required": false,
       "auto_propagate": true,
-      "description": "Contact email for public variant APIs when needed",
+      "description": "Contact email sent to NCBI, which asks callers to identify themselves",
       "secret": false
     },
     {
@@ -27,7 +27,7 @@
   "skills": [
     {
       "name": "clinical-variant-interpretation",
-      "description": "Use ClinicalVariantAgent for clinical variant resources workflows, provenance, and guarded tool/API access."
+      "description": "Moved: use biomcpagent instead."
     }
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "kit_spec": 1,
+  "service": "clinicalvariant",
+  "service_title": "clinical variant resources",
+  "kind": "sunset",
+  "notice": {
+    "status": "superseded_by",
+    "replacement": "BioMCP",
+    "replacement_id": "biomcpagent",
+    "reason": "Variant, gene and clinical evidence lookups now live in BioMCP, which covers ClinVar, MyVariant, MyGene, ClinicalTrials.gov and more.",
+    "use_instead": "Install BioMCP (BioMCPAgent) from BAAM. For raw NCBI or Ensembl identifier lookups, Public Bio Databases also works."
+  },
+  "log_level_env": "CLINICAL_VARIANT_LOG_LEVEL",
+  "targets": [
+    {
+      "name": "clinvar_eutils",
+      "base_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils",
+      "env_query": [
+        {
+          "param": "email",
+          "env": "CLINICAL_VARIANT_CONTACT_EMAIL"
+        }
+      ],
+      "get_routes": [
+        "/*.fcgi"
+      ],
+      "examples": [
+        "/esearch.fcgi"
+      ]
+    },
+    {
+      "name": "myvariant",
+      "base_url": "https://myvariant.info/v1",
+      "get_routes": [
+        "/**"
+      ],
+      "examples": [
+        "/query"
+      ]
+    },
+    {
+      "name": "clinpgx",
+      "title": "ClinPGx (formerly PharmGKB)",
+      "base_url": "https://api.clinpgx.org/v1",
+      "get_routes": [
+        "/**"
+      ],
+      "examples": [
+        "/data/gene/PA128"
+      ]
+    }
+  ],
+  "instructions": "The pharmgkb target of earlier versions is now clinpgx, because PharmGKB became ClinPGx and its API moved to api.clinpgx.org.",
+  "id": "clinicalvariantagent",
+  "display_name": "ClinicalVariantAgent"
+}
