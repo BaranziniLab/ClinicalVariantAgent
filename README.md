@@ -61,6 +61,34 @@ workflow refuses any other tag. Do not edit `src/clinicalvariantagent/_kit/` or 
 they are vendored from the kit in the Biorouter repository
 (`scripts/brxt-adapter-kit/`, documented in `docs/extensions/brxt-adapter-kit.md`).
 
+## Provenance and credits
+
+Made by the Baranzini Lab (Wanjun Gu, UCSF).
+
+Original work of the Baranzini Lab.
+
+Its content now lives in biorouter-biomcp.
+
+Version 0.2.0 was the final release under the historical ID `clinicalvariantagent`. The catalog lists the successor as BioMCP for Biorouter.
+
+The extension and the Biorouter BRXT adapter kit 1.0.0 used for this release are licensed under Apache-2.0.
+
+### Data and services
+
+The catalog credits the following services for version 0.1.0.
+
+- **ClinPGx API** was provided by ClinPGx (formerly PharmGKB). The recorded ClinPGx policy covers its predecessor PharmGKB and licenses ClinPGx data under CC BY-SA 4.0. [ClinPGx data usage policy](https://www.clinpgx.org/page/dataUsagePolicy)
+- **NCBI E-utilities** was provided by the National Center for Biotechnology Information, US National Library of Medicine. NLM claims no copyright in PubMed abstracts. Publishers or authors may hold those rights. NCBI places no restrictions on the molecular data it holds, and submitters may claim rights in their data. NCBI’s policy asks scripts to identify the tool and contact email, respect rate and scheduling limits, and show its disclaimer and copyright notice to users. [NCBI policies](https://www.ncbi.nlm.nih.gov/home/about/policies/)
+- **MyVariant.info API** was provided by Scripps Research (Su and Wu labs). The service aggregates BioThings data. Each underlying provider retains its own terms. [MyVariant.info documentation](https://docs.myvariant.info/en/latest/)
+
+### Contributors
+
+- Wanjun Gu, Baranzini Lab, UCSF: author
+
+This extension's copyright line and licence are in `LICENSE` and `NOTICE`.
+
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
+
 ## License
 
 Apache-2.0. See `LICENSE` and `NOTICE`.
