@@ -1,10 +1,12 @@
-# ClinicalVariantAgent
+# Clinical Variant
 
-Final release. ClinVar, MyVariant.info and ClinPGx lookups, now covered by BioMCP (BioMCPAgent), which replaces this extension. It keeps working until you switch, and gets no further updates.
+A Biorouter extension for ClinVar, MyVariant.info and ClinPGx.
+
+Final release. ClinVar, MyVariant.info and ClinPGx lookups, now covered by BioMCP, which replaces this extension. It keeps working until you switch, and gets no further updates.
 
 Current version: **0.2.0**
 
-> **Sunset.** ClinicalVariantAgent is now part of BioMCP (BAAM id biomcpagent). This extension gets no further updates. Why: Variant, gene and clinical evidence lookups now live in BioMCP, which covers ClinVar, MyVariant, MyGene, ClinicalTrials.gov and more. Use instead: Install BioMCP (BioMCPAgent) from BAAM. For raw NCBI or Ensembl identifier lookups, Public Bio Databases also works.
+> **Sunset.** Clinical Variant is now part of BioMCP (BAAM id biomcpagent). This extension gets no further updates. Why: Variant, gene and clinical evidence lookups now live in BioMCP, which covers ClinVar, MyVariant, MyGene, ClinicalTrials.gov and more. Use instead: Install BioMCP from BAAM. For raw NCBI or Ensembl identifier lookups, Public Bio Databases also works.
 
 This is a Biorouter extension (a `.brxt` bundle) built on the BRXT adapter kit
 1.0.0. Install it from BAAM in Biorouter, or from a file:
